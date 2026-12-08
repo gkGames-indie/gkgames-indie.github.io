@@ -1,0 +1,4 @@
+# app-ads.txt for every gkGames.indie app (one file covers all of them).
+# TODO: once the AdMob account exists, replace the line below with the one AdMob gives
+# (AdMob → Apps → View all apps → app-ads.txt) and remove the "# " in front of it.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
