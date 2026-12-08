@@ -118,7 +118,6 @@ a.tile:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; bo
 .tile__body { padding: 18px 20px 20px; }
 .tile h2 { margin: 0 0 6px; font: 16px/1.4 var(--pixel); }
 .tile p { margin: 0 0 12px; }
-.tile__more { color: var(--cyan); font-weight: 600; }
 
 /* the picture at the top of a tile */
 .cover {
@@ -129,27 +128,7 @@ a.tile:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; bo
   border-bottom: 1px solid var(--line);
 }
 .cover > img.fill { width: 100%; height: 100%; object-fit: cover; display: block; }
-/* a phone screenshot peeking up from the bottom */
-.cover > img.phone {
-  position: absolute;
-  left: 50%;
-  top: 12%;
-  width: 52%;
-  height: auto;
-  transform: translateX(-50%) rotate(-3deg);
-  border: 3px solid #0c0718;
-  border-radius: 18px;
-  box-shadow: 0 14px 34px rgba(0, 0, 0, .55);
-}
 
-.tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 14px; }
-.tags li {
-  margin: 0;
-  font: 9px/1 var(--pixel);
-  padding: 8px 10px;
-  border-radius: 999px;
-  color: var(--bg);
-}
 .badge {
   display: inline-block;
   font: 9px/1 var(--pixel);
@@ -158,23 +137,6 @@ a.tile:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; bo
   border: 1px solid var(--muted);
   color: var(--lilac);
 }
-
-/* a game's own page */
-.shots { display: flex; gap: 14px; justify-content: center; margin: 8px 0 32px; }
-.shots figure { margin: 0; flex: 0 1 240px; text-align: center; }
-.shots img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 3px solid #0c0718;
-  border-radius: 18px;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, .5);
-}
-.shots figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
-.gamelist { list-style: none; padding: 0; }
-.gamelist li { margin-bottom: 14px; }
-.gamelist strong { display: block; font: 12px/1.6 var(--pixel); }
-.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 8px; }
 
 /* the two languages of a policy */
 .policy + .policy { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
