@@ -6,6 +6,11 @@ Plain HTML and CSS (and one small script), no build step (`.nojekyll` makes GitH
 ```
 index.html                 home page: one tile per game
 app-ads.txt                AdMob's app-ads.txt, one for every app (must stay at the root)
+favicon.svg                the browser tab icon (the "g" with the four buttons)
+apple-touch-icon.png       the same on white, 180×180, for iPhone home screens
+img/logo.svg               the gkGames logo as made (navy letters, for light backgrounds)
+img/logo-on-dark.svg       the same with cream letters, used in the site's dark header
+img/gkgames-icon-512.png   the icon on white, 512×512: Play Console developer icon, GitHub org picture
 css/site.css               the one stylesheet
 js/email.js                writes the contact links in the browser (keeps the address out of the HTML for spam bots)
 fonts/                     Press Start 2P (SIL Open Font License), Latin and Greek

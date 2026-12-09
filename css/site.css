@@ -56,14 +56,9 @@ a:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-
 }
 
 /* header */
-.brand {
-  display: inline-block;
-  font: 15px/1.4 var(--pixel);
-  color: var(--cream);
-  text-decoration: none;
-  letter-spacing: 0.02em;
-}
-.brand span { color: var(--yellow); }
+/* the logo: img/logo-on-dark.svg (cream letters); img/logo.svg is the original, for light backgrounds */
+.brand { display: inline-block; line-height: 0; }
+.brand img { display: block; height: 48px; width: auto; }
 .top {
   display: flex;
   align-items: center;
