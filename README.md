@@ -23,5 +23,8 @@ and add pictures, a line about the game and the Google Play link.
 
 To try it locally: `python3 -m http.server` in this folder, then http://localhost:8000.
 
-Still to fill in (search for `TODO`): the AdMob publisher id in `app-ads.txt`
-and the children line of the privacy policy (it must match the target audience in Play Console).
+Still to fill in (search for `TODO`): the children line of the privacy policy
+(it must match the target audience in Play Console).
+
+`app-ads.txt` holds the AdMob publisher id (pub-6437753424540812). AdMob reads it from the developer website
+of each app's Play Store listing, so every game's listing must give https://gkgames-indie.github.io as its website.
