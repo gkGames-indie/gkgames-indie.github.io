@@ -1,6 +1,6 @@
 # gkgames-indie.github.io
 
-The website of gkGames.indie, served by GitHub Pages at https://gkgames-indie.github.io.
+The website of gkGames, served by GitHub Pages at https://gkgames-indie.github.io.
 Plain HTML and CSS (and one small script), no build step (`.nojekyll` makes GitHub serve the files as they are).
 
 ```
