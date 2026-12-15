@@ -14,15 +14,16 @@ img/gkgames-icon-512.png   the icon on white, 512×512: Play Console developer i
 css/site.css               the one stylesheet
 js/email.js                writes the contact links in the browser (keeps the address out of the HTML for spam bots)
 fonts/                     Press Start 2P (SIL Open Font License), Latin and Greek
-partyhub/index.html        Party Hub's page (only the name until launch)
+partyhub/index.html        Party Hub's page (only the icon and the name until launch)
 partyhub/privacy.html      Party Hub's privacy policy, Greek and English (the URL in Play Console and in the app)
-partyhub/cover.svg         neutral picture until launch
+partyhub/cover.webp        the tile picture: the app icon on the dotted background, 1200×900
+partyhub/icon.webp         the app icon, 288×288, on Party Hub's page
 lexomania/cover.svg        placeholder picture until Lexomania is ready
 ```
 
 To add a game: a folder with its `index.html`, `privacy.html` and a picture, and a tile in `index.html`.
 
-Until the games are out, the pages show only names and "Coming soon", and every page has
+Until the games are out, the pages show only names (Party Hub also its app icon) and "Coming soon", and every page has
 `<meta name="robots" content="noindex">` so search engines leave the site out. At launch: remove the noindex,
 and add pictures, a line about the game and the Google Play link.
 

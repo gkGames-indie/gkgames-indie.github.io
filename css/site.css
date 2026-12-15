@@ -133,6 +133,9 @@ a.tile:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; bo
   color: var(--lilac);
 }
 
+/* a game's own page: its app icon above the name */
+.app-icon { display: block; margin-bottom: 18px; border-radius: 22%; }
+
 /* the two languages of a policy */
 .policy + .policy { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
 .policy h2:first-of-type { margin-top: 24px; }
