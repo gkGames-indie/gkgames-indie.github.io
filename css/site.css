@@ -137,7 +137,7 @@ a.tile:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; bo
 }
 
 /* a game's own page: its app icon above the name */
-.app-icon { display: block; margin-bottom: 18px; border-radius: 22%; }
+.app-icon { display: block; margin-bottom: 18px; }
 
 /* the two languages of a policy */
 /* with JavaScript only one shows (js/lang.js); without it both, one under the other */
