@@ -81,9 +81,11 @@ strong { color: var(--cream); font-weight: 600; }
 .lede { font-size: 19px; color: var(--cream); margin-bottom: 28px; }
 .meta { color: var(--muted); font-size: 15px; }
 
-/* language switch on the privacy page */
+/* GR / EN switch, top right of every page (js/lang.js) */
 .langs { display: flex; gap: 8px; }
-.langs a {
+.langs button {
+  background: none;
+  cursor: pointer;
   font: 10px/1 var(--pixel);
   color: var(--lilac);
   text-decoration: none;
@@ -91,7 +93,8 @@ strong { color: var(--cream); font-weight: 600; }
   border: 1px solid var(--line);
   border-radius: 999px;
 }
-.langs a:hover { border-color: var(--muted); color: var(--cream); }
+.langs button:hover { border-color: var(--muted); color: var(--cream); }
+.langs button.is-on { background: var(--cream); border-color: var(--cream); color: var(--bg); }
 
 /* the games on the home page: one tile each, one column on phones */
 .games { display: grid; gap: 20px; grid-template-columns: 1fr; }
@@ -137,7 +140,8 @@ a.tile:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; bo
 .app-icon { display: block; margin-bottom: 18px; border-radius: 22%; }
 
 /* the two languages of a policy */
-.policy + .policy { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+/* with JavaScript only one shows (js/lang.js); without it both, one under the other */
+.policy:not([hidden]) + .policy { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
 .policy h2:first-of-type { margin-top: 24px; }
 
 footer {

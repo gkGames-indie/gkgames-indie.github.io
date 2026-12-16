@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="el">
+<html lang="el" data-el-title="Party Hub · Πολιτική απορρήτου">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Party Hub · Πολιτική απορρήτου / Privacy policy</title>
-  <meta name="description" content="Privacy policy of Party Hub, by gkGames.">
+  <title>Party Hub · Privacy policy</title>
+  <meta name="description" content="Privacy policy of Party Hub, by gkGames." data-el-content="Πολιτική απορρήτου του Party Hub, από την gkGames.">
   <!-- Until the games are out: search engines leave the site out of their results. Remove at launch. -->
   <meta name="robots" content="noindex">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -16,15 +16,15 @@
     <header class="top">
       <a class="brand" href="../"><img src="../img/logo-on-dark.svg" alt="gkGames" width="159" height="48"></a>
       <nav class="langs" aria-label="Language">
-        <a href="#el" hreflang="el">ΕΛ</a>
-        <a href="#en" hreflang="en">EN</a>
+        <button type="button" data-lang="el">GR</button>
+        <button type="button" data-lang="en">EN</button>
       </nav>
     </header>
 
     <main>
       <!-- When anything here changes, change both languages and the date at the top of each. -->
 
-      <article class="policy" id="el" lang="el">
+      <article class="policy" id="el" lang="el" data-lang-block="el">
         <h1>Party Hub · Πολιτική απορρήτου</h1>
         <p class="meta">Τελευταία ενημέρωση: 9 Δεκεμβρίου 2026</p>
         <p>Το Party Hub είναι παιχνίδι για παρέες από τον ανεξάρτητο δημιουργό gkGames. Αυτή η σελίδα εξηγεί ποια δεδομένα χρησιμοποιεί η εφαρμογή και γιατί.</p>
@@ -92,7 +92,7 @@
         <p><a data-u="gkgames.indie" data-d="gmail.com">gkgames.indie (at) gmail.com</a></p>
       </article>
 
-      <article class="policy" id="en" lang="en">
+      <article class="policy" id="en" lang="en" data-lang-block="en">
         <h1>Party Hub · Privacy policy</h1>
         <p class="meta">Last updated: 9 December 2026</p>
         <p>Party Hub is a party game by the independent developer gkGames. This page explains what data the app uses and why.</p>
@@ -166,5 +166,6 @@
     </footer>
   </div>
   <script src="../js/email.js" defer></script>
+  <script src="../js/lang.js" defer></script>
 </body>
 </html>

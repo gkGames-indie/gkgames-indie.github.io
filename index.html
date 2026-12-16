@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-el-title="gkGames">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>gkGames</title>
-  <meta name="description" content="Small party games for friends, made by gkGames.">
+  <meta name="description" content="Small party games for friends, made by gkGames." data-el-content="Μικρά παιχνίδια για παρέες, από την gkGames.">
   <!-- Until the games are out: search engines leave the site out of their results. Remove at launch. -->
   <meta name="robots" content="noindex">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -15,11 +15,15 @@
   <div class="wrap">
     <header class="top">
       <a class="brand" href="./"><img src="img/logo-on-dark.svg" alt="gkGames" width="159" height="48"></a>
+      <nav class="langs" aria-label="Language">
+        <button type="button" data-lang="el">GR</button>
+        <button type="button" data-lang="en">EN</button>
+      </nav>
     </header>
 
     <main>
-      <h1>Games to play together</h1>
-      <p class="lede">Small, independent games for friends in the same room. One phone, no accounts.</p>
+      <h1 data-el="Παιχνίδια για να παίζετε μαζί">Games to play together</h1>
+      <p class="lede" data-el="Μικρά, ανεξάρτητα παιχνίδια για φίλους στο ίδιο δωμάτιο. Ένα κινητό, χωρίς λογαριασμούς.">Small, independent games for friends in the same room. One phone, no accounts.</p>
 
       <div class="games">
         <!-- Until launch only the app icon and the name: then a line about the game and the Google Play link. -->
@@ -29,7 +33,7 @@
           </div>
           <div class="tile__body">
             <h2>Party Hub</h2>
-            <span class="badge">Coming soon</span>
+            <span class="badge" data-el="Έρχεται σύντομα">Coming soon</span>
           </div>
         </a>
 
@@ -41,16 +45,17 @@
           </div>
           <div class="tile__body">
             <h2>Lexomania</h2>
-            <span class="badge">Coming soon</span>
+            <span class="badge" data-el="Έρχεται σύντομα">Coming soon</span>
           </div>
         </div>
       </div>
     </main>
 
     <footer>
-      Contact: <a data-u="gkgames.indie" data-d="gmail.com">gkgames.indie (at) gmail.com</a>
+      <span data-el="Επικοινωνία:">Contact:</span> <a data-u="gkgames.indie" data-d="gmail.com">gkgames.indie (at) gmail.com</a>
     </footer>
   </div>
   <script src="js/email.js" defer></script>
+  <script src="js/lang.js" defer></script>
 </body>
 </html>

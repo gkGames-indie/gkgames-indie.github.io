@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-el-title="Party Hub · gkGames">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Party Hub · gkGames</title>
-  <meta name="description" content="Party Hub, a game by gkGames. Coming soon.">
+  <meta name="description" content="Party Hub, a game by gkGames. Coming soon." data-el-content="Party Hub, ένα παιχνίδι της gkGames. Έρχεται σύντομα.">
   <!-- Until the games are out: search engines leave the site out of their results. Remove at launch. -->
   <meta name="robots" content="noindex">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -15,19 +15,24 @@
   <div class="wrap">
     <header class="top">
       <a class="brand" href="../"><img src="../img/logo-on-dark.svg" alt="gkGames" width="159" height="48"></a>
+      <nav class="langs" aria-label="Language">
+        <button type="button" data-lang="el">GR</button>
+        <button type="button" data-lang="en">EN</button>
+      </nav>
     </header>
 
     <!-- Only the icon and the name until launch: then pictures, the games, how it plays and the Google Play link. -->
     <main>
       <img class="app-icon" src="icon.webp" alt="" width="96" height="96">
       <h1>Party Hub</h1>
-      <p><span class="badge">Coming soon</span></p>
-      <p><a href="privacy.html">Privacy policy</a></p>
+      <p><span class="badge" data-el="Έρχεται σύντομα">Coming soon</span></p>
+      <p><a href="privacy.html" data-el="Πολιτική απορρήτου">Privacy policy</a></p>
     </main>
 
     <footer>
-      <a href="../">← All games</a>
+      <a href="../" data-el="← Όλα τα παιχνίδια">← All games</a>
     </footer>
   </div>
+  <script src="../js/lang.js" defer></script>
 </body>
 </html>
