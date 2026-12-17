@@ -13,7 +13,7 @@ img/logo-on-dark.svg       the same with cream letters, used in the site's dark 
 img/gkgames-icon-512.png   the icon on white, 512×512: Play Console developer icon, GitHub org picture
 css/site.css               the one stylesheet
 js/email.js                writes the contact links in the browser (keeps the address out of the HTML for spam bots)
-fonts/                     Press Start 2P (SIL Open Font License), Latin and Greek
+fonts/                     M PLUS Rounded 1c (SIL Open Font License), Latin and Greek, as in the app
 partyhub/index.html        Party Hub's page (only the icon and the name until launch)
 partyhub/privacy.html      Party Hub's privacy policy, Greek and English (the URL in Play Console and in the app)
 partyhub/cover.webp        the tile picture: the app icon on the dotted background, 1200×900
