@@ -144,6 +144,19 @@ a.tile:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; bo
 .policy:not([hidden]) + .policy { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
 .policy h2:first-of-type { margin-top: 24px; }
 
+/* a link drawn as a pill, like the GR / EN switch (the credits under the privacy policy) */
+.more { margin-top: 40px; }
+.button {
+  display: inline-block;
+  font: 800 15px/1 var(--round);
+  color: var(--cream);
+  text-decoration: none;
+  padding: 14px 18px;
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+}
+.button:hover { border-color: var(--cream); }
+
 footer {
   margin-top: 56px;
   padding-top: 20px;

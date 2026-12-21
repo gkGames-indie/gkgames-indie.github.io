@@ -16,6 +16,7 @@ js/email.js                writes the contact links in the browser (keeps the ad
 fonts/                     M PLUS Rounded 1c (SIL Open Font License), Latin and Greek, as in the app
 partyhub/index.html        Party Hub's page (only the icon and the name until launch)
 partyhub/privacy.html      Party Hub's privacy policy, Greek and English (the URL in Play Console and in the app)
+partyhub/credits.html      Party Hub's credits and licenses (third-party material in the app, e.g. Quick, Draw! prompts)
 partyhub/cover.webp        the tile picture: the app icon on the dotted background, 1200×900
 partyhub/icon.webp         the app icon, 288×288, on Party Hub's page
 lexomania/cover.svg        placeholder picture until Lexomania is ready
